@@ -16,7 +16,7 @@ const SkillSet = ({ skills, linkedInUrl }) => (
       <h2 className="heading">Skills</h2>
       <div className="content">
         <p className="intro">
-          I&apost;ve been working in Javascript for a few years and have been enjoying how much there is to learn.  React has become one of my favorite front-end libraries and I use it in my personal projects.
+          I've been working in Javascript for a few years and have been enjoying how much there is to learn.  React has become one of my favorite front-end libraries and I use it in my personal projects.
         </p>
         <div className="skillset">
           {map(skills, (skill, index) => (

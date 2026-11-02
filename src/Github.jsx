@@ -1,35 +1,17 @@
-import React, { Component } from 'react';
+import React from 'react';
 import find from 'lodash/find';
-import GitHubCalendar from 'github-calendar';
+import { GitHubCalendar } from 'react-github-calendar';
 import Resume from './resume.json';
-import('github-calendar/dist/github-calendar.css');
 
-
-class Github extends Component {
-  componentDidMount() {
-    var githubProfile = find(Resume.basic.profiles,
-        profile => profile.network.toLowerCase() === 'github')
-
-    this.setState({
-      github: githubProfile
-    })
-    if (githubProfile) {
-      GitHubCalendar(".github-graph", githubProfile.username);
-    } else {
-      console.log('no GitHub profile found')
-    }
-  }
-
-  render() {
-    return (
-      <section className="github section">
-        <div className="section-inner">
-          <h2 className="heading">My GitHub</h2>
-          <div id="github-graph" className="github-graph"></div>
-        </div>
-      </section>
-    );
-  }
-}
+const githubProfile = find(Resume.basic.profiles,
+    profile => profile.network.toLowerCase() === 'github');
+const Github = () => (
+  <section className="github section">
+    <div className="section-inner">
+      <h2 className="heading">My GitHub</h2>
+      <GitHubCalendar username={githubProfile.username} />
+    </div>
+  </section>
+);
 
 export default Github;

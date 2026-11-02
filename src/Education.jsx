@@ -27,10 +27,10 @@ const Education = ({
               <span className="year">
                 ({
                   DateTime.fromISO(college.startDate)
-                    .toFormat('YYYY')
+                    .toFormat('yyyy')
                 }-{
                   DateTime.fromISO(college.endDate)
-                    .toFormat('YYYY')
+                    .toFormat('yyyy')
                 })
               </span>
             </h4>

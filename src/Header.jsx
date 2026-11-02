@@ -1,8 +1,12 @@
 import React from 'react';
 import { shape } from 'prop-types';
 import { Basic } from "./Types";
-import {first} from "lodash";
+import {find} from "lodash/fp";
 
+const findUrlMatchingProfileName = name => find(profile => profile.network === name);
+const findLinkedInNetworkUrl = findUrlMatchingProfileName('LinkedIn');
+const findGitHubNetworkUrl = findUrlMatchingProfileName('GitHub');
+const findEmailNetworkUrl = findUrlMatchingProfileName('Email');
 /**
  *
  * @param basics
@@ -39,12 +43,12 @@ const Header = ({
                 </h2>
                 <ul className="social list-inline">
                   <li>
-                    <a href={first(profiles, p => p.network === 'LinkedIn').url}>
+                    <a href={findLinkedInNetworkUrl(profiles).url}>
                       <i className="fa fa-linkedin"></i>
                     </a>
                   </li>
                   <li>
-                    <a href={first(profiles, p => p.network === 'GitHub').url}>
+                    <a href={findGitHubNetworkUrl(profiles).url}>
                       <i className="fa fa-github-alt"></i>
                     </a>
                   </li>
@@ -52,7 +56,7 @@ const Header = ({
             </div>
             <a
               className="btn btn-cta-primary pull-right"
-              href={first(profiles, p => p.network === 'Email').url}
+              href={findEmailNetworkUrl(profiles).url}
               rel="noopener noreferrer"
               target="_blank"
             >
