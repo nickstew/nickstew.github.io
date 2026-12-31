@@ -33,6 +33,33 @@
     },
     "work": [
         {
+            "name": "Goview",
+            "position": "Solar Security Trailer Engineer",
+            "website": "https://www.mygoview.com/",
+            "startDate": "2025-11-25",
+            "endDate": "Present",
+            "summary": "Salt Lake City, Utah",
+            "highlights": [
+                "Assembled trailers and installed cameras & accessories on mast boxes.",
+                "Rewired trailers for conversion to Victron components.",
+                "Wired custom DC circuits for remote management of Starlink power management.",
+                "Wrote NodeRed flows to power cycle custom DC circuits."
+            ]
+        },
+        {
+            "name": "Tycon Systems",
+            "position": "Solar Security Trailer Engineer",
+            "website": "https://www.tyconsystems.com/",
+            "startDate": "2025-04-17",
+            "endDate": "2025-09-30",
+            "summary": "Salt Lake City, Utah",
+            "highlights": [
+                "Drilled out enclosures for conduit and wiring.",
+                "Assembled solar assemblies and wired trailers & battery banks up to logic boards.",
+                "Tested assembled and wired trailers for Quality Control before shipping to customers."
+            ]
+        },
+        {
             "name": "Fluent Home",
             "position": "Software Developer",
             "website": "https://www.fluenthome.com/",
@@ -120,6 +147,16 @@
         }
     ],
     "skills": [
+        {
+            "name": "Problem Solving and Diagnostics",
+            "level": "95",
+            "keywords": [
+                "debugging",
+                "Engineering",
+                "Programming",
+                "Electrical problem solving"
+            ]
+        },
         {
             "name": "JavaScript",
             "level": "90",
