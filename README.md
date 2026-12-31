@@ -69,6 +69,10 @@ You give me hope, when mine's all used up.
 - [GitHub Activity Stream](http://caseyscarborough.com/projects/GitHub-activity/)
 - [GitHub Calendar Plugin](https://GitHub.com/IonicaBizau/GitHub-calendar)
 - [React](https://facebook.GitHub.io/react/)
-- [Create React App](https://GitHub.com/facebookincubator/create-react-app)
+- [Vite](https://vitejs.dev/)
 - [JSON Resume](https://jsonresume.org)
 - [Developer-Theme](https://GitHub.com/xriley/Developer-Theme)
+
+Old Dependencies:
+
+- [Create React App](https://GitHub.com/facebookincubator/create-react-app)
