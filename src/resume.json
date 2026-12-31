@@ -1,5 +1,5 @@
 {
-    "basics": {
+    "basic": {
         "name": "Nick Stewart",
         "label": "Software Engineer",
         "picture": "https://avatars.githubusercontent.com/u/1165359",
@@ -33,7 +33,34 @@
     },
     "work": [
         {
-            "company": "Fluent Home",
+            "name": "Goview",
+            "position": "Solar Security Trailer Engineer",
+            "website": "https://www.mygoview.com/",
+            "startDate": "2025-11-25",
+            "endDate": "Present",
+            "summary": "Salt Lake City, Utah",
+            "highlights": [
+                "Assembled trailers and installed cameras & accessories on mast boxes.",
+                "Rewired trailers for conversion to Victron components.",
+                "Wired custom DC circuits for remote management of Starlink power management.",
+                "Wrote NodeRed flows to power cycle custom DC circuits."
+            ]
+        },
+        {
+            "name": "Tycon Systems",
+            "position": "Solar Security Trailer Engineer",
+            "website": "https://www.tyconsystems.com/",
+            "startDate": "2025-04-17",
+            "endDate": "2025-09-30",
+            "summary": "Salt Lake City, Utah",
+            "highlights": [
+                "Drilled out enclosures for conduit and wiring.",
+                "Assembled solar assemblies and wired trailers & battery banks up to logic boards.",
+                "Tested assembled and wired trailers for Quality Control before shipping to customers."
+            ]
+        },
+        {
+            "name": "Fluent Home",
             "position": "Software Developer",
             "website": "https://www.fluenthome.com/",
             "startDate": "2019-11-01",
@@ -46,7 +73,7 @@
             ]
         },
         {
-            "company": "Rakuten Marketing",
+            "name": "Rakuten Marketing",
             "position": "Software Developer",
             "website": "https://www.rakutenmarketing.com/",
             "startDate": "2015-03-04",
@@ -58,7 +85,7 @@
             ]
         },
         {
-            "company": "Vivint",
+            "name": "Vivint",
             "position": "Senior Software Developer",
             "website": "https://www.vivint.com/",
             "startDate": "2013-09-01",
@@ -71,7 +98,7 @@
             ]
         },
         {
-            "company": "Xtrac Solutions",
+            "name": "Xtrac Solutions",
             "position": "Software Developer",
             "website": "http://www.xtracsolutions.com/",
             "startDate": "2012-07-01",
@@ -109,17 +136,27 @@
         {
             "name": "OpenSprints Electron",
             "publisher": "OpenSprints LLC.",
-            "website": "https://github.com/opensprints/opensprints-electron",
-            "summary": "OpenSprints Multiplatform Roller Racing Event Managment Application"
+            "url": "https://github.com/opensprints/opensprints-electron",
+            "summary": "OpenSprints Multiplatform Roller Racing Event Management Application"
         },
         {
             "name": "nickstew.github.io",
             "publisher": "Nick Stewart",
-            "website": "https://github.com/nickstew/nickstew.github.io",
+            "url": "https://github.com/nickstew/nickstew.github.io",
             "summary": "This website is a static single-page application developed using React.js in pure functional code. It extends the amazing template designed by Xiaoying Riley, ported over to React.js, and uses JSON Resume schema to store a Curriculum Vitae in JSON format."
         }
     ],
     "skills": [
+        {
+            "name": "Problem Solving and Diagnostics",
+            "level": "95",
+            "keywords": [
+                "debugging",
+                "Engineering",
+                "Programming",
+                "Electrical problem solving"
+            ]
+        },
         {
             "name": "JavaScript",
             "level": "90",
